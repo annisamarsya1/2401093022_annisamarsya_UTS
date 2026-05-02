@@ -53,7 +53,7 @@ class PageDetailFoods extends StatelessWidget {
                   ],
                 ),
                 const Text(
-                  "Informasi",
+                  "Informasii",
                   style: TextStyle(
                     fontWeight: FontWeight.bold,
                     fontSize: 16,
